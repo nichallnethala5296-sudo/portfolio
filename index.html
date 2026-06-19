@@ -1,0 +1,238 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+/* Header */
+header{
+    background:linear-gradient(135deg,#0f172a,#1e40af);
+    color:white;
+    padding:40px 20px;
+    text-align:center;
+}
+
+.content{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+
+.profile-img{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid white;
+    margin-top:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+.info h1{
+    font-size:2.5rem;
+    margin-bottom:10px;
+}
+
+.info p{
+    font-size:1.1rem;
+}
+
+/* Navigation */
+nav{
+    background:#1e293b;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* Sections in Rows */
+.main-container{
+    display:flex;
+    flex-direction:column;
+    max-width:900px;
+    margin:20px auto;
+    gap:20px;
+}
+
+section{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#0f172a;
+    margin-bottom:15px;
+    border-bottom:2px solid #38bdf8;
+    padding-bottom:5px;
+}
+
+/* Skills */
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin-bottom:8px;
+}
+
+/* Projects */
+.project{
+    background:#f8fafc;
+    padding:12px;
+    margin-top:10px;
+    border-left:4px solid #38bdf8;
+    border-radius:5px;
+}
+
+.project h3{
+    margin-bottom:5px;
+}
+
+/* Buttons */
+.btn{
+    display:inline-block;
+    margin-top:10px;
+    margin-right:10px;
+    padding:10px 18px;
+    background:#0f172a;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:#1e40af;
+}
+
+/* Footer */
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <div class="content">
+        <div class="info">
+            <h1>Nethala Nichall</h1>
+            <p>Data Analyst | Programmer | Student</p>
+        </div>
+
+        <img src="king.jpeg" alt="Nethala Nichall" class="profile-img">
+    </div>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="main-container">
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Hello, I'm Nethala Nichall, a passionate Data Analyst,
+            Programmer, and Computer Science student. I enjoy working
+            with data, solving problems, and developing software
+            applications that improve efficiency and user experience.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>Java</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>C Programming</li>
+            <li>C++</li>
+            <li>Python</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Super Store Analysis</h3>
+            <p>Analyzed sales data to identify trends and improve business decisions.</p>
+        </div>
+
+        <div class="project">
+            <h3>Restaurant Management Bill</h3>
+            <p>Food ordering and billing system that automatically calculates customer bills.</p>
+        </div>
+
+        <div class="project">
+            <h3>Digital Clock</h3>
+            <p>Real-time digital clock using JavaScript.</p>
+        </div>
+
+        <div class="project">
+            <h3>Fixed Deposit Calculator</h3>
+            <p>Calculates fixed deposit returns based on principal amount, interest rate, and duration.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <p><strong>Email:</strong> nichallnethala5296@gmail.com</p>
+        <p><strong>Phone:</strong> +91 7680049193</p>
+
+        <a href="https://github.com/nichallnethala5296-sudo" class="btn">
+            GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/nichall-nethala-47aab0373" class="btn">
+            LinkedIn
+        </a>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2025 Nethala Nichall. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+```
